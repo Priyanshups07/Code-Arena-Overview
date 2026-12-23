@@ -1,0 +1,47 @@
+<svg width="840" height="320" viewBox="0 0 840 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="840" height="320" rx="14" fill="#0D1117"/>
+  <rect x="0.5" y="0.5" width="839" height="319" rx="13.5" stroke="#30363D"/>
+
+  <!-- Top bar -->
+  <rect x="1" y="1" width="838" height="40" rx="13" fill="#161B22"/>
+  <line x1="1" y1="41" x2="839" y2="41" stroke="#30363D"/>
+  <circle cx="22" cy="21" r="4.5" fill="#FF5F56"/>
+  <circle cx="38" cy="21" r="4.5" fill="#FFBD2E"/>
+  <circle cx="54" cy="21" r="4.5" fill="#27C93F"/>
+  <text x="76" y="25" fill="#C9D1D9" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="12" font-weight="600">Arena • Room #4829</text>
+  <rect x="730" y="11" width="90" height="20" rx="6" fill="#0D1117" stroke="#30363D"/>
+  <text x="775" y="25" text-anchor="middle" fill="#10B981" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">⏱ 24:18</text>
+
+  <!-- Left panel: Problem -->
+  <rect x="16" y="56" width="310" height="248" rx="10" fill="#161B22" stroke="#30363D"/>
+  <text x="32" y="82" fill="#F0F6FC" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" font-weight="600">1. Two Sum</text>
+  <rect x="112" y="68" width="48" height="18" rx="9" fill="#052E16"/>
+  <text x="136" y="80" text-anchor="middle" fill="#34D399" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="10" font-weight="600">Easy</text>
+  <text x="32" y="108" fill="#8B949E" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11.5">Given an array of integers nums and an</text>
+  <text x="32" y="125" fill="#8B949E" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11.5">integer target, return indices of the</text>
+  <text x="32" y="142" fill="#8B949E" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11.5">two numbers that add up to target.</text>
+
+  <rect x="32" y="164" width="278" height="64" rx="8" fill="#0D1117" stroke="#30363D"/>
+  <text x="44" y="184" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Input:  nums = [2, 7, 11, 15], target = 9</text>
+  <text x="44" y="202" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Output: [0, 1]</text>
+  <text x="44" y="218" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">3 / 3 sample cases passed</text>
+
+  <!-- Right panel: Code Editor -->
+  <rect x="340" y="56" width="484" height="172" rx="10" fill="#161B22" stroke="#30363D"/>
+  <text x="356" y="78" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">solution.py • Python 3</text>
+  <line x1="340" y1="88" x2="824" y2="88" stroke="#30363D"/>
+  <text x="356" y="112" fill="#FF7B72" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">def <tspan fill="#D2A8FF">twoSum</tspan><tspan fill="#C9D1D9">(nums, target):</tspan></text>
+  <text x="372" y="132" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">seen = {}</text>
+  <text x="372" y="152" fill="#FF7B72" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">for <tspan fill="#C9D1D9">i, n </tspan><tspan fill="#FF7B72">in </tspan><tspan fill="#79C0FF">enumerate</tspan><tspan fill="#C9D1D9">(nums):</tspan></text>
+  <text x="388" y="172" fill="#FF7B72" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">if <tspan fill="#C9D1D9">target - n </tspan><tspan fill="#FF7B72">in </tspan><tspan fill="#C9D1D9">seen:</tspan></text>
+  <text x="404" y="192" fill="#FF7B72" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">return <tspan fill="#C9D1D9">[seen[target - n], i]</tspan></text>
+  <text x="388" y="212" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">seen[n] = i</text>
+
+  <!-- Bottom right: Test Runner -->
+  <rect x="340" y="240" width="484" height="64" rx="10" fill="#161B22" stroke="#30363D"/>
+  <circle cx="360" cy="272" r="5" fill="#10B981"/>
+  <text x="374" y="268" fill="#34D399" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600">Accepted</text>
+  <text x="374" y="286" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Runtime: 12 ms • Memory: 14.2 MB</text>
+  <rect x="720" y="256" width="88" height="32" rx="8" fill="#10B981"/>
+  <text x="764" y="276" text-anchor="middle" fill="#0D1117" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="12" font-weight="600">Submit</text>
+</svg>
